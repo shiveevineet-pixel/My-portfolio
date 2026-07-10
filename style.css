@@ -543,6 +543,12 @@ header {
 
 }
 
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
 #menu-btn {
     display: none;
     background: transparent;
@@ -550,7 +556,6 @@ header {
     font-size: 1.8rem;
     color: #fff;
     cursor: pointer;
-    margin-left: 20px;
 }
 
 .mobile-menu {
@@ -2622,7 +2627,7 @@ RESPONSIVE 992
 
     #menu-btn {
 
-        display: block;
+        display: flex;
 
     }
 
