@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Preet Rajput | AI Automation & Web Developer</title>
+
+    <meta name="description"
+        content="Portfolio of Preet Rajput - AI Automation, Web Development, UI Design, Three.js Experiences">
+
+    <meta name="theme-color" content="#0a0a0a">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================================================= -->
+    <!-- LOADER -->
+    <!-- ================================================= -->
+
+    <div id="loader">
+
+        <div class="loader-bg"></div>
+
+        <div class="loader-center">
+
+            <h1 class="loader-logo">
+
+                PR Dream
+
+            </h1>
+
+            <div class="loader-line">
+
+                <div class="loader-progress"></div>
+
+            </div>
+
+            <p class="loader-text">
+
+                Initializing Portfolio...
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ================================================= -->
+    <!-- VIDEO BACKGROUND -->
+    <!-- ================================================= -->
+
+    <video autoplay loop muted playsinline id="bg-video">
+        <source src="theme.mp4" type="video/mp4">
+    </video>
+
+    <!-- ================================================= -->
+    <!-- THREE JS CANVAS -->
+    <!-- ================================================= -->
+
+    <div id="three-container"></div>
+
+    <!-- ================================================= -->
+    <!-- NOISE -->
+    <!-- ================================================= -->
+
+    <div class="noise"></div>
+
+    <!-- ================================================= -->
+    <!-- GLOW -->
+    <!-- ================================================= -->
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <div class="background-glow glow-three"></div>
+
+    <!-- ================================================= -->
+    <!-- NAVBAR -->
+    <!-- ================================================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <span>P</span>RDream
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+
+                    <a href="#home">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#about">
+
+                        About
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#services">
+
+                        Services
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#projects">
+
+                        Projects
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a href="#contact">
+
+                        Contact
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+            <div class="nav-buttons">
+
+                <a href="#contact" class="hire-btn">
+
+                    Hire Me
+
+                </a>
+
+                <button id="menu-btn">
+
+                    <i class="fas fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- ================================================= -->
+    <!-- MOBILE MENU -->
+    <!-- ================================================= -->
+
+    <div class="mobile-menu">
+
+        <a href="#home">Home</a>
+
+        <a href="#about">About</a>
+
+        <a href="#services">Services</a>
+
+        <a href="#projects">Projects</a>
+
+        <a href="#contact">Contact</a>
+
+    </div>
+
+    <!-- ================================================= -->
+    <!-- HERO -->
+    <!-- ================================================= -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-left">
+
+            <p class="small-text">
+
+                WELCOME TO MY WORLD
+
+            </p>
+
+            <h1>
+
+                Hi,
+
+                <br>
+
+                I'm
+
+                <span>
+
+                    Preet
+
+                </span>
+
+                Rajput
+
+            </h1>
+
+            <h2 class="typing">
+
+            </h2>
+
+            <p class="hero-description">
+
+                I build premium AI automations,
+                modern web experiences,
+                interactive interfaces,
+                and scalable digital products
+                for startups and businesses.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="primary-btn">
+
+                    View Work
+
+                </a>
+
+                <a href="#contact" class="secondary-btn">
+
+                    Let's Talk
+
+                </a>
+
+            </div>
+
+            <div class="social-icons">
+
+                <a href="#" target="_blank">
+
+                    <i class="fab fa-github"></i>
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/preet-rajput-9b7643399" target="_blank">
+
+                    <i class="fab fa-linkedin"></i>
+
+                </a>
+
+                <a href="https://www.instagram.com/pr_dream12" target="_blank">
+
+                    <i class="fab fa-instagram"></i>
+
+                </a>
+
+                <a href="https://discord.com/channels/1386932298338795531/1386932299261804688" target="_blank">
+
+                    <i class="fab fa-discord"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="hero-card">
+
+                <div class="ring"></div>
+
+                <div class="ring ring2"></div>
+
+                <div class="ring ring3"></div>
+
+                <div class="hero-image">
+
+                    <div class="image-placeholder">
+
+                        PR
+
+                    </div>
+
+                </div>
+
+                <div class="floating-card card1">
+
+                    AI
+
+                </div>
+
+                <div class="floating-card card2">
+
+                    Three.js
+
+                </div>
+
+                <div class="floating-card card3">
+
+                    Automation
+
+                </div>
+
+                <div class="floating-card card4">
+
+                    GSAP
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="scroll-indicator">
+
+            <span>
+
+                Scroll
+
+            </span>
+
+            <div class="mouse">
+
+                <div class="wheel"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- ABOUT -->
+    <!-- ================================================= -->
+
+    <section id="about" class="about section">
+        <div class="section-header">
+            <p>DISCOVER</p>
+            <h2>About Me</h2>
+        </div>
+        <div class="about-wrapper">
+            <div class="about-image">
+                <div class="image-border"></div>
+                <div class="image-glow"></div>
+                <div class="profile-placeholder">PR</div>
+            </div>
+            <div class="about-right">
+                <h3>I'm Preet Rajput, a creative developer and AI specialist.</h3>
+                <p>I build interactive web experiences and AI-powered automations that push the boundaries of digital
+                    design and functionality.</p>
+                <div class="about-grid">
+                    <div class="about-box">
+                        <h4>2+</h4>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="about-box">
+                        <h4>20+</h4>
+                        <p>Projects Completed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================= -->
+    <!-- SERVICES -->
+    <!-- ================================================= -->
+
+    <section id="services" class="services section">
+        <div class="section-header">
+            <p>WHAT I DO</p>
+            <h2>My Services</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-robot"></i></div>
+                <h3>AI Automation</h3>
+                <p>Custom workflows using n8n and Botpress to scale your business operations intelligently.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-code"></i></div>
+                <h3>Web Development</h3>
+                <p>High-performance, beautifully designed websites built with modern frameworks and vanilla JavaScript.
+                </p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon"><i class="fas fa-cube"></i></div>
+                <h3>3D Experiences</h3>
+                <p>Immersive WebGL and Three.js scenes to give your website a premium, unforgettable feel.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================= -->
+    <!-- PROJECTS -->
+    <!-- ================================================= -->
+
+    <section id="projects" class="projects section">
+        <div class="section-header">
+            <p>PORTFOLIO</p>
+            <h2>Featured Projects</h2>
+        </div>
+        <div class="project-grid">
+            <div class="project-card reveal">
+                <div class="project-overlay"></div>
+                <h3>Dreamers Design</h3>
+                <p>A full-service creative agency website featuring deep AI integrations and 3D interactions.</p>
+                <a href="#">View Project</a>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-overlay"></div>
+                <h3>Jobtic</h3>
+                <p>An AI-powered interview preparation platform with resume parsing and simulation capabilities.</p>
+                <a href="#">View Project</a>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-overlay"></div>
+                <h3>Ultra Premium Portfolio</h3>
+                <p>A cutting-edge personal portfolio utilizing advanced Three.js particle systems and GSAP.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================= -->
+    <!-- EXPERIENCE / TIMELINE -->
+    <!-- ================================================= -->
+
+    <section id="experience" class="experience section">
+
+        <div class="section-header">
+            <p>MY JOURNEY</p>
+            <h2>Experience</h2>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-line"></div>
+
+            <div class="timeline-item left">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-card">
+
+                    <span class="timeline-year">
+                        2025
+                    </span>
+
+                    <h3>
+                        Dreamers Design
+                    </h3>
+
+                    <h4>
+                        Founder
+                    </h4>
+
+                    <p>
+
+                        Started a creative agency focused on
+                        modern websites,
+                        branding,
+                        AI automation
+                        and business solutions.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-item right">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-card">
+
+                    <span class="timeline-year">
+
+                        2025
+
+                    </span>
+
+                    <h3>
+
+                        AI Automation
+
+                    </h3>
+
+                    <h4>
+
+                        n8n & Botpress
+
+                    </h4>
+
+                    <p>
+
+                        Developed AI chatbots,
+                        workflow automations,
+                        email systems
+                        and intelligent business assistants.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-item left">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-card">
+
+                    <span class="timeline-year">
+
+                        2026
+
+                    </span>
+
+                    <h3>
+
+                        Jobtic
+
+                    </h3>
+
+                    <h4>
+
+                        Product Developer
+
+                    </h4>
+
+                    <p>
+
+                        Created an AI-powered interview
+                        preparation platform focused on
+                        resumes,
+                        interview simulations
+                        and career guidance.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- STATS -->
+    <!-- ================================================= -->
+
+    <section class="stats">
+
+        <div class="stats-container">
+
+            <div class="stat-box">
+
+                <h2 class="counter" data-target="20">
+                    0
+                </h2>
+
+                <p>
+
+                    Projects
+
+                </p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2 class="counter" data-target="15">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Technologies
+
+                </p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2 class="counter" data-target="99">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Client Satisfaction %
+
+                </p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2 class="counter" data-target="2">
+
+                    0
+
+                </h2>
+
+                <p>
+
+                    Years Learning
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- TESTIMONIALS -->
+    <!-- ================================================= -->
+
+    <section class="testimonials section">
+
+        <div class="section-header">
+
+            <p>
+
+                FEEDBACK
+
+            </p>
+
+            <h2>
+
+                Testimonials
+
+            </h2>
+
+        </div>
+
+        <div class="testimonial-slider">
+
+            <div class="testimonial-card">
+
+                <i class="fas fa-quote-left"></i>
+
+                <p>
+
+                    Professional,
+                    creative
+                    and easy to work with.
+
+                </p>
+
+                <h4>
+
+                    Future Client
+
+                </h4>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <i class="fas fa-quote-left"></i>
+
+                <p>
+
+                    Delivered exactly
+                    what we needed.
+
+                </p>
+
+                <h4>
+
+                    Startup Founder
+
+                </h4>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <i class="fas fa-quote-left"></i>
+
+                <p>
+
+                    Amazing animations
+                    and clean UI.
+
+                </p>
+
+                <h4>
+
+                    Business Owner
+
+                </h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- CONTACT -->
+    <!-- ================================================= -->
+
+    <section id="contact" class="contact section">
+
+        <div class="section-header">
+
+            <p>
+
+                GET IN TOUCH
+
+            </p>
+
+            <h2>
+
+                Contact Me
+
+            </h2>
+
+        </div>
+
+        <div class="contact-wrapper">
+
+            <div class="contact-left">
+
+                <h3>
+
+                    Let's Build Something Amazing.
+
+                </h3>
+
+                <p>
+
+                    I'm available for freelance work,
+                    AI automation,
+                    websites
+                    and creative projects.
+
+                </p>
+
+                <div class="contact-item">
+
+                    <i class="fas fa-envelope"></i>
+
+                    <span>
+
+                        prdream12@gmail.com
+
+                    </span>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fab fa-discord"></i>
+
+                    <span>
+
+                        pr_dream
+
+                    </span>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fas fa-location-dot"></i>
+
+                    <span>
+
+                        India
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="contact-right">
+
+                <form id="contact-form" action="https://formspree.io/f/xbdvngkl" method="POST">
+
+                    <input type="text" name="name" placeholder="Your Name" required>
+
+                    <input type="email" name="email" placeholder="Email" required>
+
+                    <input type="text" name="subject" placeholder="Subject" required>
+
+                    <textarea name="message" rows="7" placeholder="Write your message..." required></textarea>
+
+                    <button type="submit" id="submit-btn">
+
+                        Send Message
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================================================= -->
+    <!-- FOOTER -->
+    <!-- ================================================= -->
+
+    <footer>
+
+        <div class="footer-top">
+
+            <div class="footer-logo">
+
+                <h2>
+
+                    PRDream
+
+                </h2>
+
+                <p>
+
+                    AI Automation • Web Development • Design
+
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="#home">Home</a>
+
+                <a href="#about">About</a>
+
+                <a href="#services">Services</a>
+
+                <a href="#projects">Projects</a>
+
+                <a href="#contact">Contact</a>
+
+            </div>
+
+            <div class="footer-social">
+
+                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+
+                <a href="https://www.linkedin.com/in/preet-rajput-9b7643399" target="_blank"><i
+                        class="fab fa-linkedin"></i></a>
+
+                <a href="https://www.instagram.com/pr_dream12" target="_blank"><i class="fab fa-instagram"></i></a>
+
+                <a href="https://discord.com/channels/1386932298338795531/1386932299261804688" target="_blank"><i
+                        class="fab fa-discord"></i></a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+
+                © 2026 Preet Rajput. All Rights Reserved.
+
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ================================================= -->
+    <!-- EXTRA EFFECT LAYERS -->
+    <!-- ================================================= -->
+
+    <div class="scroll-progress"></div>
+
+    <div class="back-to-top">
+
+        <i class="fas fa-arrow-up"></i>
+
+    </div>
+
+    <div class="floating-orb orb-1"></div>
+    <div class="floating-orb orb-2"></div>
+    <div class="floating-orb orb-3"></div>
+    <div class="floating-orb orb-4"></div>
+    <div class="floating-orb orb-5"></div>
+
+    <!-- ================================================= -->
+    <!-- END OF HTML -->
+    <!-- ================================================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.166/build/three.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+
+    <script src="script.js?v=2"></script>
+
+</body>
+
+</html>
