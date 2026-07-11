@@ -289,7 +289,7 @@ if (typing) {
 
     }
 
-    type();
+    //type();
 
 }
 
