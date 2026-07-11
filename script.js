@@ -135,7 +135,7 @@ let countersAnimated = false;
 
 if (typeof IntersectionObserver !== "undefined") {
     const countersObserver = new IntersectionObserver((entries) => {
-        if(entries[0].isIntersecting && !countersAnimated) {
+        if (entries[0].isIntersecting && !countersAnimated) {
             countersAnimated = true;
             counters.forEach(counter => {
                 const target = +counter.dataset.target;
@@ -156,7 +156,7 @@ if (typeof IntersectionObserver !== "undefined") {
     }, { threshold: 0.5 });
 
     const statsSection = document.querySelector('.stats');
-    if(statsSection) {
+    if (statsSection) {
         countersObserver.observe(statsSection);
     }
 }
@@ -225,27 +225,7 @@ ${(y - rect.height / 2) / 10}px)`;
 
 });
 
-/*=========================
-FLOATING CARDS
-=========================*/
 
-document.addEventListener("mousemove", (e) => {
-
-    const cards = document.querySelectorAll(".floating-card");
-
-    cards.forEach((card, index) => {
-
-        const speed = (index + 1) * 0.02;
-
-        card.style.transform =
-
-            `translate(${e.clientX * speed}px,
-
-${e.clientY * speed}px)`;
-
-    });
-
-});
 
 /*=========================
 TYPEWRITER
@@ -317,18 +297,41 @@ if (typing) {
 LENIS SMOOTH SCROLL
 =========================*/
 
+let lenis;
+
 if (typeof Lenis !== "undefined") {
-    const lenis = new Lenis({
+    lenis = new Lenis({
         duration: 1.2,
         easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-        smooth: true,
+        direction: "vertical",
+        gestureDirection: "vertical",
+        mouseMultiplier: 1,
+        touchMultiplier: 2,
+        infinite: false,
     });
 
-    function raf(time) {
-        lenis.raf(time);
+    // Keep GSAP ScrollTrigger in sync with Lenis' smooth scroll
+    if (typeof ScrollTrigger !== "undefined") {
+        lenis.on("scroll", ScrollTrigger.update);
+    }
+
+    // Drive Lenis off GSAP's ticker instead of a separate rAF loop —
+    // this is what gives Dreamers Designs its buttery, in-sync feel
+    // when Lenis scroll and GSAP animations run together.
+    if (typeof gsap !== "undefined") {
+        gsap.ticker.add((time) => {
+            lenis.raf(time * 1000);
+        });
+        gsap.ticker.lagSmoothing(0);
+    } else {
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
         requestAnimationFrame(raf);
     }
-    requestAnimationFrame(raf);
+} else {
+    console.warn("Lenis not loaded — smooth scroll disabled. Check the CDN script tag in index.html.");
 }
 
 /*=========================
@@ -399,7 +402,7 @@ if (typeof THREE !== "undefined") {
 
             // Wave effect
             const positions = particlesGeometry.attributes.position.array;
-            for(let i = 0; i < particlesCount; i++) {
+            for (let i = 0; i < particlesCount; i++) {
                 const i3 = i * 3;
                 const x = positions[i3];
                 // subtle movement
@@ -455,14 +458,14 @@ const contactForm = document.getElementById('contact-form');
 const submitBtn = document.getElementById('submit-btn');
 
 if (contactForm) {
-    contactForm.addEventListener('submit', async function(e) {
+    contactForm.addEventListener('submit', async function (e) {
         e.preventDefault();
-        
+
         submitBtn.innerHTML = 'Sending...';
         submitBtn.disabled = true;
 
         const data = new FormData(contactForm);
-        
+
         try {
             const response = await fetch(contactForm.action, {
                 method: 'POST',
@@ -471,7 +474,7 @@ if (contactForm) {
                     'Accept': 'application/json'
                 }
             });
-            
+
             if (response.ok) {
                 submitBtn.innerHTML = 'Message Sent Successfully <i class="fas fa-check" style="margin-left: 5px;"></i>';
                 submitBtn.style.background = '#10b981';
