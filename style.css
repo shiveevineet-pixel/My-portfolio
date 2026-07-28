@@ -973,13 +973,23 @@ PROFILE
 
 }
 
-.image-placeholder {
+.hero-avatar {
 
-    font-size: 5rem;
+    width: 100%;
 
-    font-weight: 900;
+    height: 100%;
 
-    font-family: 'Space Grotesk';
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    position: relative;
+
+    z-index: 1;
+
+    border: 3px solid rgba(255, 27, 69, 0.4);
+
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
 
 }
 
@@ -1265,25 +1275,19 @@ ABOUT
 
 }
 
-.profile-placeholder {
+.about-avatar {
 
     width: 100%;
 
     height: 100%;
 
-    display: flex;
+    object-fit: cover;
 
-    align-items: center;
+    border-radius: 30px;
 
-    justify-content: center;
+    position: relative;
 
-    font-size: 7rem;
-
-    font-weight: 900;
-
-    font-family: 'Space Grotesk';
-
-    color: #ff2d57;
+    z-index: 1;
 
 }
 
